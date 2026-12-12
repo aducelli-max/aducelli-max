@@ -1,6 +1,6 @@
 <div align="center">
 
-# Bonjour, je suis Ducellier Alix 👋
+# Bonjour, je suis Alix DUCELLIER 👋
 
 ### Data Analyst · Business Intelligence · Performance opérationnelle
 
@@ -55,36 +55,30 @@ mindmap
 
 <div align="center">
 
-[![Télécharger mon CV](https://img.shields.io/badge/Télécharger_mon_CV-PDF-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Alix_Ducellier_CV_Data_Analyst.pdf)
+[![Voir mon CV](https://img.shields.io/badge/Voir_mon_CV-PDF-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/aducelli-max/aducelli-max/blob/main/Alix_Ducellier_CV_Data_Analyst.pdf)
+[![Télécharger mon CV](https://img.shields.io/badge/Télécharger_mon_CV-PDF-EF4444?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/aducelli-max/aducelli-max/main/Alix_Ducellier_CV_Data_Analyst.pdf)
 
 </div>
 
-- **Expérience :** près de 20 ans dans la relation client, le recouvrement, l'administration des ventes et le pilotage de performance
-- **Certification :** Data Analyst — RNCP 37429, niveau 6
-- **Management :** pilotage d'une équipe de 12 collaborateurs
-- **Opérationnel :** jusqu'à 150 dossiers par jour sous SLA de 48 heures
-- **Approche :** besoins métier, fiabilisation des données, KPI, reporting et conduite du changement
+- Le bouton **Voir mon CV** ouvre le fichier PDF dans l'interface GitHub ou dans le lecteur PDF du navigateur.
+- Le bouton **Télécharger mon CV** utilise directement le fichier brut hébergé sur GitHub. Le navigateur peut l'afficher avant de proposer l'enregistrement, selon sa configuration.
 
-## Projets publics
+## Répertoires publics
 
-| Projet | Réalisations | Stack |
-|---|---|---|
-| [📦 recouvrement-analytics](https://github.com/aducelli-max/recouvrement-analytics) | Analyse B2B du recouvrement : suivi des paiements, risques et indicateurs opérationnels. | Python |
-| [🏃 Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava) | Collecte de données Strava et météo, analyse de performance et recommandation d'entraînement. | Python · API Strava · ML |
-| [📊 Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop) | Pilotage ventes, finances, logistique et ressources humaines avec des KPI décisionnels. | Power BI · DAX · SQL |
-| [🎬 Cinéma — projet_cinema](https://github.com/aducelli-max/projet_cinema) | Application de recommandation de films avec analyse, NLP et similarité cosinus. | Python · Pandas · NLP · Streamlit |
-| [📓 Master_Notebook](https://github.com/aducelli-max/Master_Notebook) | Notebooks techniques issus de ma formation en analyse de données. | Jupyter Notebook |
+| Répertoire | Langage principal |
+|---|---|
+| [🏃 Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava) | Python |
+| [📊 Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop) | — |
+| [🎬 projet_cinema](https://github.com/aducelli-max/projet_cinema) | Python |
 
-## Projets privés & réalisations confidentielles
+## Répertoires privés
 
-> Les dépôts suivants ne sont pas publiés sur GitHub. Ils sont présentés à titre de réalisations professionnelles ou académiques, sans lien ni contenu confidentiel.
+Ces dépôts ne sont pas accessibles publiquement. Ils sont mentionnés uniquement à titre informatif :
 
-- **Pilotage de la relation client et administration des ventes** — suivi de la qualité, de la productivité et des SLA à l'échelle opérationnelle
-- **Pilotage du recouvrement grands comptes** — analyse des retards, litiges, budgets, résultats et plans d'action
-- **Outils de reporting interne** — tableaux de bord Excel et conception des besoins pour une transition vers Power BI/Tableau
-- **Optimisation des processus** — fiabilisation, cartographie et réduction des anomalies en coordination avec les équipes IT, Commerce et Marketing
-
-**Statut :** projets privés · code, données et documents internes non accessibles
+- `recouvrement-analytics`
+- `Master_Notebook`
+- `dbt_projet-`
+- `PROJET2_CINEMA`
 
 ## Compétences
 
