@@ -1,6 +1,6 @@
 <div align="center">
 
-# Bonjour, je suis Ducellier Alix 👋
+# Bonjour, je suis Alix DUCELLIER 👋
 
 ### Data Analyst · Business Intelligence · Performance opérationnelle
 
