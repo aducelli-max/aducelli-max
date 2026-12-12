@@ -138,6 +138,7 @@ SCRUM, Python, Pandas, NumPy, TF-IDF, OneHotEncoder, MultiLabelBinarizer, Standa
 
 ### Soft skills
 
+![Management](https://img.shields.io/badge/Management-2563EB?style=for-the-badge)
 ![Rigueur](https://img.shields.io/badge/Rigueur-2563EB?style=for-the-badge)
 ![Autonomie](https://img.shields.io/badge/Autonomie-2563EB?style=for-the-badge)
 ![Esprit analytique](https://img.shields.io/badge/Esprit_analytique-2563EB?style=for-the-badge)
