@@ -62,22 +62,47 @@ flowchart LR
 - Le bouton **Voir mon CV** ouvre le fichier PDF dans l'interface GitHub ou dans le lecteur PDF du navigateur.
 - Le bouton **Télécharger mon CV** utilise directement le fichier brut hébergé sur GitHub. Le navigateur peut l'afficher avant de proposer l'enregistrement, selon sa configuration.
 
-## Répertoires publics
+## Projets publics
 
-| Répertoire | Données & API | ML & méthodes | Apport du projet |
-|---|---|---|---|
-| [🏃 Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava) | **Données :** activités Strava, distance, allure, durée, fréquence cardiaque, dénivelé et météo. **API :** Strava OAuth 2.0 et Open-Meteo. | Python, Pandas, Scikit-Learn, feature engineering, prédiction et visualisation Plotly. | Estimer l'effort d'une sortie selon les conditions météo et recommander le meilleur créneau d'entraînement sur les trois prochains jours. |
-| [📊 Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop) | **Données :** base relationnelle de ventes, commandes, clients, produits, employés et stock. **API :** aucune API externe utilisée. | SQL, Power BI, Power Query, DAX, modélisation relationnelle, contrôle qualité et définition de KPI. | Centraliser quatre domaines métier — ventes, finances, logistique et ressources humaines — dans un tableau de bord décisionnel interactif. |
-| [🎬 projet_cinema](https://github.com/aducelli-max/projet_cinema) | **Données :** films, résumés, genres, équipe, pays, studios, revenus, budgets et notes provenant de bases IMDb/TMDB. **API :** TMDB et Deep-translator pour les traductions. | SCRUM, Python, Pandas, NumPy, TF-IDF, OneHotEncoder, MultiLabelBinarizer, StandardScaler et similarité cosinus. | Recommander des films adaptés au profil consulté et fournir un tableau de bord opérationnel pour piloter un cinéma malgré le manque de préférences initiales. |
+### 🏃 [Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava)
 
-## Répertoires privés
+**Apport du projet**  
+Estimer l'effort d'une sortie selon les conditions météo et recommander le meilleur créneau d'entraînement sur les trois prochains jours.
 
-Ces dépôts ne sont pas accessibles publiquement. Ils sont mentionnés uniquement à titre informatif :
+**Données & API**  
+Activités Strava : distance, allure, durée, fréquence cardiaque, dénivelé et météo.  
+APIs Strava OAuth 2.0 et Open-Meteo.
 
-- `recouvrement-analytics`
-- `Master_Notebook`
-- `dbt_projet-`
-- `PROJET2_CINEMA`
+**ML & méthodes**  
+Python, Pandas, Scikit-Learn, feature engineering, prédiction et visualisation Plotly.
+
+---
+
+### 📊 [Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop)
+
+**Apport du projet**  
+Centraliser quatre domaines métier — ventes, finances, logistique et ressources humaines — dans un tableau de bord décisionnel interactif.
+
+**Données & API**  
+Base relationnelle de ventes, commandes, clients, produits, employés et stock.  
+Aucune API externe utilisée.
+
+**ML & méthodes**  
+SQL, Power BI, Power Query, DAX, modélisation relationnelle, contrôle qualité et définition de KPI.
+
+---
+
+### 🎬 [projet_cinema](https://github.com/aducelli-max/projet_cinema)
+
+**Apport du projet**  
+Recommander des films adaptés au profil consulté et fournir un tableau de bord opérationnel pour piloter un cinéma malgré le manque de préférences initiales.
+
+**Données & API**  
+Films, résumés, genres, équipe, pays, studios, revenus, budgets et notes issus de bases IMDb/TMDB.  
+APIs TMDB et Deep-translator pour les traductions.
+
+**ML & méthodes**  
+SCRUM, Python, Pandas, NumPy, TF-IDF, OneHotEncoder, MultiLabelBinarizer, StandardScaler et similarité cosinus.
 
 ## Compétences
 
@@ -110,6 +135,14 @@ Ces dépôts ne sont pas accessibles publiquement. Ils sont mentionnés uniqueme
 ![Agile Scrum](https://img.shields.io/badge/Agile_Scrum-2496ED?style=for-the-badge)
 ![Data Storytelling](https://img.shields.io/badge/Data_Storytelling-6F42C1?style=for-the-badge)
 ![Conduite du changement](https://img.shields.io/badge/Conduite_du_changement-7F52FF?style=for-the-badge)
+
+### Soft skills
+
+![Rigueur](https://img.shields.io/badge/Rigueur-2563EB?style=for-the-badge)
+![Autonomie](https://img.shields.io/badge/Autonomie-2563EB?style=for-the-badge)
+![Esprit analytique](https://img.shields.io/badge/Esprit_analytique-2563EB?style=for-the-badge)
+![Sens relationnel](https://img.shields.io/badge/Sens_relationnel-2563EB?style=for-the-badge)
+![Curiosité](https://img.shields.io/badge/Curiosité-2563EB?style=for-the-badge)
 
 ## Statistiques GitHub
 
