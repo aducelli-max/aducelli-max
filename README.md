@@ -27,29 +27,28 @@ Avec près de 20 ans d'expérience dans des environnements orientés client et p
 ## Ma polyvalence
 
 ```mermaid
-mindmap
-  root((ALIX DUCELLIER))
-    Data
-      SQL
-      Python
-      Statistiques
-      Machine Learning
-    Business Intelligence
-      Power BI
-      DAX
-      Power Query
-      Datavisualisation
-    Métier
-      Gestion de portefeuille
-      Recouvrement
-      Relation client
-      Analyse des KPI
-    Management
-      Équipe de 12
-      SLA 48 heures
-      Amélioration continue
-      Collaboration transverse
+flowchart LR
+    A[1. Besoin métier] --> B[2. Données fiables]
+    B --> C[3. Analyse & KPI]
+    C --> D[4. Modélisation & BI]
+    D --> E[5. Décision actionnable]
+
+    A -.- F[Près de 20 ans de relation client<br/>recouvrement & management]
+    B -.- G[CRM Salesforce, Excel, SQL<br/>ventes, clients, opérations]
+    C -.- H[Python, DAX, statistiques<br/>écarts, tendances, risques]
+    D -.- I[Power BI, Machine Learning<br/>tableaux de bord & prévisions]
+    E -.- J[Prioriser, optimiser<br/>piloter & accompagner le changement]
 ```
+
+**À lire simplement :** je transforme une question métier en données vérifiées, puis en indicateurs, visualisations ou modèles qui permettent de décider plus vite.
+
+| Légende | Signification |
+|---|---|
+| **Besoin métier** | Comprendre ce que le décideur veut améliorer |
+| **Données fiables** | Collecter, nettoyer et contrôler les informations |
+| **Analyse & KPI** | Mesurer la performance, les écarts et les tendances |
+| **Modélisation & BI** | Prédire, segmenter ou construire des tableaux de bord |
+| **Décision actionnable** | Transformer les résultats en actions concrètes |
 
 ## CV
 
@@ -65,11 +64,11 @@ mindmap
 
 ## Répertoires publics
 
-| Répertoire | Langage principal |
-|---|---|
-| [🏃 Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava) | Python |
-| [📊 Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop) | — |
-| [🎬 projet_cinema](https://github.com/aducelli-max/projet_cinema) | Python |
+| Répertoire | Données & API | ML & méthodes | Apport du projet |
+|---|---|---|---|
+| [🏃 Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava) | **Données :** activités Strava, distance, allure, durée, fréquence cardiaque, dénivelé et météo. **API :** Strava OAuth 2.0 et Open-Meteo. | Python, Pandas, Scikit-Learn, feature engineering, prédiction et visualisation Plotly. | Estimer l'effort d'une sortie selon les conditions météo et recommander le meilleur créneau d'entraînement sur les trois prochains jours. |
+| [📊 Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop) | **Données :** base relationnelle de ventes, commandes, clients, produits, employés et stock. **API :** aucune API externe utilisée. | SQL, Power BI, Power Query, DAX, modélisation relationnelle, contrôle qualité et définition de KPI. | Centraliser quatre domaines métier — ventes, finances, logistique et ressources humaines — dans un tableau de bord décisionnel interactif. |
+| [🎬 projet_cinema](https://github.com/aducelli-max/projet_cinema) | **Données :** films, résumés, genres, équipe, pays, studios, revenus, budgets et notes provenant de bases IMDb/TMDB. **API :** TMDB et Deep-translator pour les traductions. | SCRUM, Python, Pandas, NumPy, TF-IDF, OneHotEncoder, MultiLabelBinarizer, StandardScaler et similarité cosinus. | Recommander des films adaptés au profil consulté et fournir un tableau de bord opérationnel pour piloter un cinéma malgré le manque de préférences initiales. |
 
 ## Répertoires privés
 
