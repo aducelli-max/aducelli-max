@@ -202,12 +202,42 @@ SCRUM, Python, Pandas, NumPy, TF-IDF, OneHotEncoder, MultiLabelBinarizer, Standa
 ![Sens relationnel](https://img.shields.io/badge/Sens_relationnel-2563EB?style=for-the-badge)
 ![Curiosité](https://img.shields.io/badge/Curiosité-2563EB?style=for-the-badge)
 
-## Statistiques GitHub
+## Statistiques & réalisations
+
+*Repères des trois projets publics présentés dans ce portfolio.*
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aducelli-max&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Statistiques GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aducelli-max&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&locale=fr" alt="Langages les plus utilisés" />
+  <img src="https://img.shields.io/badge/Projets_documentés-3-1f6feb?style=for-the-badge" alt="3 projets documentés" />
+  <img src="https://img.shields.io/badge/Projets_illustrés-3-6f42c1?style=for-the-badge" alt="3 projets illustrés" />
 </p>
+
+### Technologies mobilisées
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-666666?style=flat-square)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![API Strava](https://img.shields.io/badge/API_Strava-FC4C02?style=flat-square&logo=strava&logoColor=white)
+![Open-Meteo](https://img.shields.io/badge/Open--Meteo-4C9F70?style=flat-square)
+![TMDB API](https://img.shields.io/badge/TMDB_API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
+
+### Dernières mises à jour des projets présentés
+
+| Projet | Dernière mise à jour GitHub |
+|---|---|
+| [Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava) | 22 novembre 2026 |
+| [Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop) | 13 novembre 2026 |
+| [projet_cinema](https://github.com/aducelli-max/projet_cinema) | 13 novembre 2026 |
+
+### Principales réalisations
+
+- **Aide à la décision sportive :** analyse croisée des activités Strava et de la météo, estimation de l'effort et recommandation de créneaux d'entraînement.
+- **Pilotage d'activité :** tableau de bord Power BI couvrant ventes, finances, logistique et ressources humaines.
+- **Recommandation et pilotage cinéma :** moteur de films similaires et tableau de bord KPI pour l'administration.
 
 ---
 
