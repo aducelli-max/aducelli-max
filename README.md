@@ -87,20 +87,72 @@ flowchart LR
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+![Folium](https://img.shields.io/badge/Folium-77B829?style=flat-square)
 ![Strava API](https://img.shields.io/badge/Strava_API-FC4C02?style=flat-square&logo=strava&logoColor=white)
 ![Open-Meteo](https://img.shields.io/badge/Open--Meteo-4C9F70?style=flat-square)
 
-**Apport du projet**  
-Estimer l'effort d'une sortie selon les conditions météo et recommander le meilleur créneau d'entraînement sur les trois prochains jours.
+**En bref :** application d'aide à la décision qui rapproche les sorties Strava des conditions météo, compare une course réelle à une estimation et classe des créneaux d'entraînement sur trois jours.
 
-**Données & API**  
-Activités Strava : distance, allure, durée, fréquence cardiaque, dénivelé et météo.  
-APIs Strava OAuth 2.0 et Open-Meteo.
+<details>
+<summary>Étude de cas détaillée — contexte, données, méthode, résultats et limites</summary>
 
-**ML & méthodes**  
-Python, Pandas, Scikit-Learn, feature engineering, prédiction et visualisation Plotly.
+### 1. Contexte
 
-[Code de l'application](https://github.com/aducelli-max/Running-Analytics-Strava/blob/main/app.py) · [Dépôt et captures](https://github.com/aducelli-max/Running-Analytics-Strava)
+L'allure et l'effort d'une sortie ne dépendent pas uniquement de la distance. La météo, le dénivelé et l'heure peuvent varier d'une séance à l'autre, ce qui rend les comparaisons et la planification moins évidentes.
+
+### 2. Objectif
+
+Exploiter l'historique personnel des sorties pour estimer la vitesse et la durée d'une course selon son contexte, puis aider à choisir un créneau météo favorable aujourd'hui, demain ou après-demain.
+
+### 3. Données et préparation
+
+- **Strava — activités :** type de sport, dates, distance, temps en mouvement, vitesse moyenne, dénivelé et fréquence cardiaque moyenne.
+- **Strava — flux GPS :** coordonnées, altitude, vitesse lissée, distance cumulée et fréquence cardiaque par point.
+- **Open-Meteo :** température, humidité relative, précipitations, couverture nuageuse et vitesse du vent au lieu et à l'heure de la sortie.
+- **Préparation :** conversion des dates UTC vers l'heure locale de Paris, calcul de la distance en kilomètres, de la vitesse, de l'allure et de la durée, puis création de variables météo croisées avec la distance.
+- **Valeurs manquantes :** certaines variables météo utilisent une moyenne du mois ou une valeur saisonnière de secours. En cas d'indisponibilité de l'API météo, le code utilise aussi des valeurs de repli fixes.
+
+**Variables données au modèle :** `temp_mean`, `rh_mean`, `precip_mean`, `cloud_mean`, `wind_mean`, `temp_x_dist`, `wind_x_dist`, `rh_x_dist`, `precip_x_dist`, `total_elevation_gain`, `distance_km`, `month` et `hour`. La cible prédite est `vitesse_kmh` (**vitesse moyenne en km/h**).
+
+### 4. Méthodologie Machine Learning
+
+Le code utilise une régression `GradientBoostingRegressor` de Scikit-Learn. La vitesse prédite est ensuite convertie en durée (`distance ÷ vitesse`) et en allure.
+
+Pour les créneaux futurs, l'application estime aussi la météo prévue. La **note météo** est un calcul heuristique distinct du modèle : `100 − 2 × |température − 12| − 1,5 × vent − 0,3 × humidité − 5 × pluie`, borné entre 0 et 100. La couverture nuageuse n'entre pas dans cette note.
+
+### 5. Technologies et architecture
+
+**Architecture :** Strava OAuth 2.0 et flux d'activités → synchronisation et préparation Python/Pandas → fichiers CSV d'activités enrichies et de points GPS ; Open-Meteo alimente les variables météo → Scikit-Learn estime la vitesse → Streamlit restitue comparaison, carte Folium, graphiques Plotly et recommandations.
+
+Technologies : Python, Pandas, NumPy, Scikit-Learn, Streamlit, Plotly, Folium, API Strava et API Open-Meteo.
+
+### 6. Réalisation et comparaison
+
+L'application permet de synchroniser les activités, parcourir l'historique, visualiser des traces GPS, consulter la météo et sélectionner une course de référence. Elle compare alors **durée, vitesse et allure réelles** aux estimations du modèle et affiche leurs écarts en pourcentage.
+
+La comparaison utilise les conditions météo et les caractéristiques de la course sélectionnée. L'application précise que cet écart **n'isole pas l'effet causal de la météo**. La fréquence cardiaque réelle est affichée, mais elle n'est pas prédite par le modèle de régression.
+
+### 7. Résultats observables et limites
+
+**Exemple visible dans les captures du dépôt :** la recommandation affiche « Après-demain, 17 h » avec une note météo de **65,6/100**. Pour la course de référence illustrée (14,7 km), l'écran d'estimation indique **1 h 23** et **5 min 39 s/km**. Ce sont les valeurs d'une capture d'interface, pas une mesure de précision du modèle ni une garantie de résultat.
+
+**Limites à connaître :**
+
+- Le dépôt ne fournit ni métrique d'évaluation (MAE, RMSE, etc.), ni séparation entraînement/test, ni validation croisée. Il ne permet donc pas de conclure à la précision prédictive.
+- En l'absence de fichier modèle pré-entraîné, le code entraîne le modèle sur l'ensemble des lignes disponibles et requiert au moins deux activités valides. La course comparée peut ainsi faire partie des données d'entraînement ; l'écart affiché n'est pas une validation indépendante.
+- L'interface filtre les activités de course à pied, mais la fonction d'entraînement ne filtre pas explicitement le type de sport. Les autres activités présentes dans le CSV peuvent donc entrer dans l'entraînement.
+- Le dépôt public ne contient pas l'historique personnel Strava ni un modèle pré-entraîné : les estimations nécessitent une synchronisation avec un compte et les données correspondantes.
+- La note de créneau repose sur des coefficients définis dans le code ; elle n'est pas une probabilité ni une validation physiologique. L'estimation de fréquence cardiaque future, lorsqu'elle est affichée, provient elle aussi d'une règle météo séparée, pas du modèle ML.
+
+### 8. Valeur métier
+
+Le projet transforme des données d'activité et de météo en repères directement lisibles : comparer une sortie à une estimation, visualiser un parcours, comprendre les conditions et planifier un créneau. La recommandation sert d'aide à la planification ; elle ne remplace ni une validation du modèle ni un avis médical ou d'entraînement.
+
+</details>
+
+[Code de l'application](https://github.com/aducelli-max/Running-Analytics-Strava/blob/main/app.py) · [Pipeline de synchronisation](https://github.com/aducelli-max/Running-Analytics-Strava/blob/main/utils/strava_sync.py) · [Collecte météo](https://github.com/aducelli-max/Running-Analytics-Strava/blob/main/utils/meteo.py) · [Modèle ML](https://github.com/aducelli-max/Running-Analytics-Strava/blob/main/ml/utils_ml.py) · [Dépôt et captures](https://github.com/aducelli-max/Running-Analytics-Strava)
 
 ---
 
