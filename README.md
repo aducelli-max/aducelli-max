@@ -79,10 +79,7 @@ flowchart LR
 
 ### 🏃 [Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava)
 
-<p align="center">
-  <a href="https://github.com/aducelli-max/Running-Analytics-Strava"><img src="./assets/strava-estimation.png" alt="Estimation d'un entraînement selon les conditions météo" width="49%" /></a>
-  <a href="https://github.com/aducelli-max/Running-Analytics-Strava"><img src="./assets/strava-weather.png" alt="Comparaison des créneaux d'entraînement selon la météo" width="49%" /></a>
-</p>
+**En bref :** j'ai créé une application qui met en regard mes sorties Strava et la météo. Elle compare une course à une estimation et aide à repérer un créneau de course plus favorable.
 
 **Outils utilisés :**
 
@@ -95,7 +92,10 @@ flowchart LR
 ![Strava API](https://img.shields.io/badge/Strava_API-FC4C02?style=flat-square&logo=strava&logoColor=white)
 ![Open-Meteo](https://img.shields.io/badge/Open--Meteo-4C9F70?style=flat-square)
 
-**En bref :** j'ai créé une application qui met en regard mes sorties Strava et la météo. Elle compare une course à une estimation et aide à repérer un créneau de course plus favorable.
+<p align="center">
+  <a href="https://github.com/aducelli-max/Running-Analytics-Strava"><img src="./assets/strava-estimation.png" alt="Estimation d'un entraînement selon les conditions météo" width="49%" /></a>
+  <a href="https://github.com/aducelli-max/Running-Analytics-Strava"><img src="./assets/strava-weather.png" alt="Comparaison des créneaux d'entraînement selon la météo" width="49%" /></a>
+</p>
 
 <details>
 <summary>Étude de cas — les 8 étapes, expliquées simplement</summary>
@@ -162,13 +162,7 @@ L'outil transforme un historique de sorties et des informations météo en repè
 
 ### 📊 [Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop)
 
-<p align="center">
-  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-sales.png" alt="Tableau de bord Power BI — pilotage des ventes" width="100%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-finance.png" alt="Tableau de bord Power BI — pilotage financier" width="49%" /></a>
-  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-hr.png" alt="Tableau de bord Power BI — ressources humaines" width="49%" /></a>
-</p>
+**En bref :** un tableau de bord pour aider la direction à suivre, au même endroit, les ventes, les finances, les stocks et les équipes.
 
 **Outils utilisés :**
 
@@ -177,7 +171,13 @@ L'outil transforme un historique de sorties et des informations météo en repè
 ![DAX](https://img.shields.io/badge/DAX-666666?style=flat-square)
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logo=microsoft&logoColor=white)
 
-**En bref :** un tableau de bord pour aider la direction à suivre, au même endroit, les ventes, les finances, les stocks et les équipes.
+<p align="center">
+  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-sales.png" alt="Tableau de bord Power BI — pilotage des ventes" width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-finance.png" alt="Tableau de bord Power BI — pilotage financier" width="49%" /></a>
+  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-hr.png" alt="Tableau de bord Power BI — ressources humaines" width="49%" /></a>
+</p>
 
 **À noter :** le projet analyse l'activité à partir des données ; il n'utilise pas de modèle de Machine Learning ni d'API externe.
 
@@ -243,12 +243,7 @@ Le tableau de bord aide les responsables à répondre à des questions concrète
 
 ### 🎬 [projet_cinema](https://github.com/aducelli-max/projet_cinema)
 
-<p align="center">
-  <a href="https://github.com/aducelli-max/projet_cinema"><img src="./assets/cinema-recommendations.png" alt="Application cinéma — films recommandés par similarité" width="100%" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/aducelli-max/projet_cinema"><img src="./assets/cinema-dashboard.png" alt="Application cinéma — tableau de bord administrateur" width="100%" /></a>
-</p>
+**En bref :** une application qui aide les spectateurs à découvrir des films proches de celui qu'ils choisissent, et donne au cinéma des indicateurs pour suivre son activité.
 
 **Outils utilisés :**
 
@@ -259,7 +254,12 @@ Le tableau de bord aide les responsables à répondre à des questions concrète
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![TMDB API](https://img.shields.io/badge/TMDB_API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
 
-**En bref :** une application qui aide les spectateurs à découvrir des films proches de celui qu'ils choisissent, et donne au cinéma des indicateurs pour suivre son activité.
+<p align="center">
+  <a href="https://github.com/aducelli-max/projet_cinema"><img src="./assets/cinema-recommendations.png" alt="Application cinéma — films recommandés par similarité" width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aducelli-max/projet_cinema"><img src="./assets/cinema-dashboard.png" alt="Application cinéma — tableau de bord administrateur" width="100%" /></a>
+</p>
 
 <details>
 <summary>Étude de cas — les 8 étapes, expliquées simplement</summary>
