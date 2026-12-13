@@ -84,6 +84,8 @@ flowchart LR
   <a href="https://github.com/aducelli-max/Running-Analytics-Strava"><img src="./assets/strava-weather.png" alt="Comparaison des créneaux d'entraînement selon la météo" width="49%" /></a>
 </p>
 
+**Outils utilisés :**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -93,62 +95,64 @@ flowchart LR
 ![Strava API](https://img.shields.io/badge/Strava_API-FC4C02?style=flat-square&logo=strava&logoColor=white)
 ![Open-Meteo](https://img.shields.io/badge/Open--Meteo-4C9F70?style=flat-square)
 
-**En bref :** application d'aide à la décision qui rapproche les sorties Strava des conditions météo, compare une course réelle à une estimation et classe des créneaux d'entraînement sur trois jours.
+**En bref :** j'ai créé une application qui met en regard mes sorties Strava et la météo. Elle compare une course à une estimation et aide à repérer un créneau de course plus favorable.
 
 <details>
-<summary>Étude de cas détaillée — contexte, données, méthode, résultats et limites</summary>
+<summary>Étude de cas — les 8 étapes, expliquées simplement</summary>
 
-### 1. Contexte
+### 1. Le contexte
 
-L'allure et l'effort d'une sortie ne dépendent pas uniquement de la distance. La météo, le dénivelé et l'heure peuvent varier d'une séance à l'autre, ce qui rend les comparaisons et la planification moins évidentes.
+Deux sorties de même distance peuvent donner des résultats différents. La météo, le dénivelé et l'heure de départ changent les conditions de course. L'historique Strava seul ne suffit donc pas à comparer facilement les séances ni à choisir quand repartir.
 
-### 2. Objectif
+### 2. L'objectif
 
-Exploiter l'historique personnel des sorties pour estimer la vitesse et la durée d'une course selon son contexte, puis aider à choisir un créneau météo favorable aujourd'hui, demain ou après-demain.
+Utiliser les sorties passées pour estimer la durée d'une course dans des conditions données et comparer les créneaux météo d'aujourd'hui, de demain et d'après-demain.
 
-### 3. Données et préparation
+### 3. Les données
 
-- **Strava — activités :** type de sport, dates, distance, temps en mouvement, vitesse moyenne, dénivelé et fréquence cardiaque moyenne.
-- **Strava — flux GPS :** coordonnées, altitude, vitesse lissée, distance cumulée et fréquence cardiaque par point.
-- **Open-Meteo :** température, humidité relative, précipitations, couverture nuageuse et vitesse du vent au lieu et à l'heure de la sortie.
-- **Préparation :** conversion des dates UTC vers l'heure locale de Paris, calcul de la distance en kilomètres, de la vitesse, de l'allure et de la durée, puis création de variables météo croisées avec la distance.
-- **Valeurs manquantes :** certaines variables météo utilisent une moyenne du mois ou une valeur saisonnière de secours. En cas d'indisponibilité de l'API météo, le code utilise aussi des valeurs de repli fixes.
+- **Strava :** date, distance, durée, vitesse, dénivelé, fréquence cardiaque et tracé GPS (positions enregistrées pendant la course).
+- **Open-Meteo :** température, humidité, pluie, nuages et vent au lieu et à l'heure de la sortie.
+- **Préparation :** les dates et unités sont mises au même format afin de pouvoir comparer les sorties et les conditions météo. Quand une information météo manque, le programme la complète avec une moyenne ou une valeur de saison ; si le service météo ne répond pas, il utilise des valeurs de remplacement.
 
-**Variables données au modèle :** `temp_mean`, `rh_mean`, `precip_mean`, `cloud_mean`, `wind_mean`, `temp_x_dist`, `wind_x_dist`, `rh_x_dist`, `precip_x_dist`, `total_elevation_gain`, `distance_km`, `month` et `hour`. La cible prédite est `vitesse_kmh` (**vitesse moyenne en km/h**).
+### 4. La méthode
 
-### 4. Méthodologie Machine Learning
+Le programme apprend à partir des sorties enregistrées : il observe la vitesse réalisée, la distance, le dénivelé, l'heure et la météo. Il s'en sert pour **estimer une vitesse**, puis calcule l'allure et le temps correspondant à la distance choisie.
 
-Le code utilise une régression `GradientBoostingRegressor` de Scikit-Learn. La vitesse prédite est ensuite convertie en durée (`distance ÷ vitesse`) et en allure.
+La note qui classe les créneaux météo est calculée séparément. Elle résume la température, le vent, l'humidité et la pluie : **ce n'est ni une prévision de performance ni une probabilité**.
 
-Pour les créneaux futurs, l'application estime aussi la météo prévue. La **note météo** est un calcul heuristique distinct du modèle : `100 − 2 × |température − 12| − 1,5 × vent − 0,3 × humidité − 5 × pluie`, borné entre 0 et 100. La couverture nuageuse n'entre pas dans cette note.
+### 5. Les outils et le parcours des données
 
-### 5. Technologies et architecture
+**Parcours :** Strava fournit les sorties et le tracé GPS ; Open-Meteo fournit la météo ; le programme rassemble et prépare ces informations ; l'estimation est ensuite présentée dans une application avec cartes, graphiques et recommandations.
 
-**Architecture :** Strava OAuth 2.0 et flux d'activités → synchronisation et préparation Python/Pandas → fichiers CSV d'activités enrichies et de points GPS ; Open-Meteo alimente les variables météo → Scikit-Learn estime la vitesse → Streamlit restitue comparaison, carte Folium, graphiques Plotly et recommandations.
+Les principaux outils sont Python et Pandas pour préparer les données, Scikit-Learn pour les estimations, puis Streamlit, Plotly et Folium pour l'application, les graphiques et les cartes.
 
-Technologies : Python, Pandas, NumPy, Scikit-Learn, Streamlit, Plotly, Folium, API Strava et API Open-Meteo.
+### 6. Ce qui a été réalisé
 
-### 6. Réalisation et comparaison
+L'application synchronise les sorties, affiche l'historique et les parcours sur une carte, puis permet de sélectionner une course. Elle compare sa durée, sa vitesse et son allure réelles avec les valeurs estimées.
 
-L'application permet de synchroniser les activités, parcourir l'historique, visualiser des traces GPS, consulter la météo et sélectionner une course de référence. Elle compare alors **durée, vitesse et allure réelles** aux estimations du modèle et affiche leurs écarts en pourcentage.
+La comparaison donne un repère, mais **ne permet pas d'affirmer que la météo est la cause de l'écart**. Le modèle n'estime pas la fréquence cardiaque.
 
-La comparaison utilise les conditions météo et les caractéristiques de la course sélectionnée. L'application précise que cet écart **n'isole pas l'effet causal de la météo**. La fréquence cardiaque réelle est affichée, mais elle n'est pas prédite par le modèle de régression.
+### 7. Exemple et limites
 
-### 7. Résultats observables et limites
+Dans une capture du projet, l'application recommande **après-demain à 17 h**, avec une note météo de **65,6/100**. Pour la sortie illustrée de 14,7 km, elle affiche un temps estimé de **1 h 23** et une allure de **5 min 39 s/km**. Ce sont des valeurs visibles dans l'exemple, pas la preuve que le modèle atteint cette précision sur les autres sorties.
 
-**Exemple visible dans les captures du dépôt :** la recommandation affiche « Après-demain, 17 h » avec une note météo de **65,6/100**. Pour la course de référence illustrée (14,7 km), l'écran d'estimation indique **1 h 23** et **5 min 39 s/km**. Ce sont les valeurs d'une capture d'interface, pas une mesure de précision du modèle ni une garantie de résultat.
+**Ce que les captures et le code permettent de confirmer :** l'application produit une comparaison et une recommandation. En revanche, le dépôt ne présente pas de test indépendant ni de mesure permettant de vérifier la précision des estimations. Lorsque le modèle est créé à partir de l'historique, il utilise toutes les lignes disponibles : la course comparée peut donc déjà avoir servi à l'entraîner. L'écran filtre les sorties de course, mais l'entraînement ne filtre pas explicitement les autres sports.
 
-**Limites à connaître :**
+Pour fonctionner, l'application a besoin d'un compte Strava et de son historique : ces données personnelles ne sont pas incluses dans le dépôt public. La note météo suit des règles définies dans le programme, et non une évaluation médicale ou sportive.
 
-- Le dépôt ne fournit ni métrique d'évaluation (MAE, RMSE, etc.), ni séparation entraînement/test, ni validation croisée. Il ne permet donc pas de conclure à la précision prédictive.
-- En l'absence de fichier modèle pré-entraîné, le code entraîne le modèle sur l'ensemble des lignes disponibles et requiert au moins deux activités valides. La course comparée peut ainsi faire partie des données d'entraînement ; l'écart affiché n'est pas une validation indépendante.
-- L'interface filtre les activités de course à pied, mais la fonction d'entraînement ne filtre pas explicitement le type de sport. Les autres activités présentes dans le CSV peuvent donc entrer dans l'entraînement.
-- Le dépôt public ne contient pas l'historique personnel Strava ni un modèle pré-entraîné : les estimations nécessitent une synchronisation avec un compte et les données correspondantes.
-- La note de créneau repose sur des coefficients définis dans le code ; elle n'est pas une probabilité ni une validation physiologique. L'estimation de fréquence cardiaque future, lorsqu'elle est affichée, provient elle aussi d'une règle météo séparée, pas du modèle ML.
+### 8. À quoi cela sert
 
-### 8. Valeur métier
+L'outil transforme un historique de sorties et des informations météo en repères faciles à consulter. Il aide à comparer une séance et à choisir un créneau de course ; la décision reste celle du coureur.
 
-Le projet transforme des données d'activité et de météo en repères directement lisibles : comparer une sortie à une estimation, visualiser un parcours, comprendre les conditions et planifier un créneau. La recommandation sert d'aide à la planification ; elle ne remplace ni une validation du modèle ni un avis médical ou d'entraînement.
+</details>
+
+<details>
+<summary>Quelques précisions techniques (facultatif)</summary>
+
+- Le modèle utilisé est un `GradientBoostingRegressor`. Il estime la vitesse moyenne en km/h à partir de la température, l'humidité, la pluie, les nuages, le vent, la distance, le dénivelé, le mois, l'heure et certaines combinaisons météo-distance.
+- La note de créneau est calculée indépendamment du modèle : `100 − 2 × |température − 12| − 1,5 × vent − 0,3 × humidité − 5 × pluie`, avec une note limitée entre 0 et 100. Les nuages ne sont pas pris en compte.
+- Le code demande au moins deux sorties utilisables pour entraîner le modèle. Ce minimum technique ne suffit pas à démontrer sa fiabilité.
+- La fréquence cardiaque future, si affichée, est calculée à partir d'une règle météo distincte ; elle n'est pas produite par le modèle de vitesse.
 
 </details>
 
