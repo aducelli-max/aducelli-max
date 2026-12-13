@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/data-analyst-banner.svg" alt="Data Analyst — comprendre le métier, analyser les données, éclairer la décision" width="100%" />
+
 # Alix DUCELLIER | Data Analyst
 
 ### Data Analyst · Business Intelligence · Performance opérationnelle
@@ -77,6 +79,17 @@ flowchart LR
 
 ### 🏃 [Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava)
 
+<p align="center">
+  <a href="https://github.com/aducelli-max/Running-Analytics-Strava"><img src="./assets/strava-estimation.png" alt="Estimation d'un entraînement selon les conditions météo" width="49%" /></a>
+  <a href="https://github.com/aducelli-max/Running-Analytics-Strava"><img src="./assets/strava-weather.png" alt="Comparaison des créneaux d'entraînement selon la météo" width="49%" /></a>
+</p>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Strava API](https://img.shields.io/badge/Strava_API-FC4C02?style=flat-square&logo=strava&logoColor=white)
+![Open-Meteo](https://img.shields.io/badge/Open--Meteo-4C9F70?style=flat-square)
+
 **Apport du projet**  
 Estimer l'effort d'une sortie selon les conditions météo et recommander le meilleur créneau d'entraînement sur les trois prochains jours.
 
@@ -87,9 +100,24 @@ APIs Strava OAuth 2.0 et Open-Meteo.
 **ML & méthodes**  
 Python, Pandas, Scikit-Learn, feature engineering, prédiction et visualisation Plotly.
 
+[Code de l'application](https://github.com/aducelli-max/Running-Analytics-Strava/blob/main/app.py) · [Dépôt et captures](https://github.com/aducelli-max/Running-Analytics-Strava)
+
 ---
 
 ### 📊 [Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop)
+
+<p align="center">
+  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-sales.png" alt="Tableau de bord Power BI — pilotage des ventes" width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-finance.png" alt="Tableau de bord Power BI — pilotage financier" width="49%" /></a>
+  <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-hr.png" alt="Tableau de bord Power BI — ressources humaines" width="49%" /></a>
+</p>
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-666666?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logo=microsoft&logoColor=white)
 
 **Apport du projet**  
 Centraliser quatre domaines métier — ventes, finances, logistique et ressources humaines — dans un tableau de bord décisionnel interactif.
@@ -101,9 +129,23 @@ Aucune API externe utilisée.
 **ML & méthodes**  
 SQL, Power BI, Power Query, DAX, modélisation relationnelle, contrôle qualité et définition de KPI.
 
+[Fichier du rapport Power BI (.pbit)](https://github.com/aducelli-max/Models-and-Toys-Shop/blob/main/Tableau%20de%20bord%20Toys%20and%20Models.pbit) · [Dépôt et captures](https://github.com/aducelli-max/Models-and-Toys-Shop)
+
 ---
 
 ### 🎬 [projet_cinema](https://github.com/aducelli-max/projet_cinema)
+
+<p align="center">
+  <a href="https://github.com/aducelli-max/projet_cinema"><img src="./assets/cinema-recommendations.png" alt="Application cinéma — films recommandés par similarité" width="100%" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aducelli-max/projet_cinema"><img src="./assets/cinema-dashboard.png" alt="Application cinéma — tableau de bord administrateur" width="100%" /></a>
+</p>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TMDB API](https://img.shields.io/badge/TMDB_API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
 
 **Apport du projet**  
 Recommander des films adaptés au profil consulté et fournir un tableau de bord opérationnel pour piloter un cinéma malgré le manque de préférences initiales.
@@ -114,6 +156,10 @@ APIs TMDB et Deep-translator pour les traductions.
 
 **ML & méthodes**  
 SCRUM, Python, Pandas, NumPy, TF-IDF, OneHotEncoder, MultiLabelBinarizer, StandardScaler et similarité cosinus.
+
+[Code de l'application Streamlit](https://github.com/aducelli-max/projet_cinema/blob/main/final_app.py) · [Dépôt et captures](https://github.com/aducelli-max/projet_cinema)
+
+> Les trois dépôts ne renseignent pas de démonstration hébergée en ligne. Les liens ci-dessus donnent accès au code, au rapport Power BI et aux captures disponibles.
 
 ## Compétences
 
