@@ -250,24 +250,76 @@ Le tableau de bord aide les responsables à répondre à des questions concrète
   <a href="https://github.com/aducelli-max/projet_cinema"><img src="./assets/cinema-dashboard.png" alt="Application cinéma — tableau de bord administrateur" width="100%" /></a>
 </p>
 
+**Outils utilisés :**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 ![TMDB API](https://img.shields.io/badge/TMDB_API-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
 
-**Apport du projet**  
-Recommander des films adaptés au profil consulté et fournir un tableau de bord opérationnel pour piloter un cinéma malgré le manque de préférences initiales.
+**En bref :** une application qui aide les spectateurs à découvrir des films proches de celui qu'ils choisissent, et donne au cinéma des indicateurs pour suivre son activité.
 
-**Données & API**  
-Films, résumés, genres, équipe, pays, studios, revenus, budgets et notes issus de bases IMDb/TMDB.  
-APIs TMDB et Deep-translator pour les traductions.
+<details>
+<summary>Étude de cas — les 8 étapes, expliquées simplement</summary>
 
-**ML & méthodes**  
-SCRUM, Python, Pandas, NumPy, TF-IDF, OneHotEncoder, MultiLabelBinarizer, StandardScaler et similarité cosinus.
+### 1. Le contexte
 
-[Code de l'application Streamlit](https://github.com/aducelli-max/projet_cinema/blob/main/final_app.py) · [Dépôt et captures](https://github.com/aducelli-max/projet_cinema)
+Un cinéma local souhaite attirer son public grâce à un catalogue en ligne et à des idées de films à découvrir. Le défi : les visiteurs n'ont pas encore indiqué leurs goûts dans l'application.
 
-> Les trois dépôts ne renseignent pas de démonstration hébergée en ligne. Les liens ci-dessus donnent accès au code, au rapport Power BI et aux captures disponibles.
+### 2. L'objectif
+
+Créer un site où l'on peut parcourir et rechercher des films, obtenir des suggestions à partir d'un film choisi et donner au cinéma une vue d'ensemble de son catalogue et de son activité.
+
+### 3. Les données
+
+Le projet rassemble des informations de films provenant d'IMDb et de TMDB : titres, résumés, genres, équipe du film, pays, sociétés de production, années, notes, budgets et recettes. TMDB fournit aussi des informations complémentaires, dont les résumés en français.
+
+### 4. La méthode
+
+Le visiteur choisit un film. L'application cherche ensuite les autres films qui lui ressemblent par leur résumé, leur genre, leur équipe et leur époque, puis en propose jusqu'à dix.
+
+Cette méthode fonctionne sans connaître les préférences du visiteur : elle part du film sélectionné, pas d'un historique de goûts personnels.
+
+### 5. Les outils et le parcours des données
+
+**Parcours :** les catalogues IMDb et TMDB fournissent les informations ; le programme les rassemble et compare les films ; Streamlit présente le catalogue, les suggestions et les tableaux de bord.
+
+Les résumés et certaines informations sont récupérés auprès de TMDB. Deep-translator (Google Translate) sert à traduire les avis des spectateurs en français.
+
+### 6. Ce qui a été réalisé
+
+- **Pour les visiteurs :** accueil avec films populaires, recherche et filtres, fiches avec résumé, note et bande-annonce, suggestions de films similaires et avis traduits.
+- **Pour le cinéma :** espace d'administration avec indicateurs sur le catalogue, les genres, les notes, les avis et la rentabilité moyenne par genre ; une rubrique permet aussi de gérer des archives PDF.
+
+Le projet a été réalisé en équipe de trois personnes, selon une méthode de travail Scrum.
+
+### 7. Résultats et limites
+
+Le dépôt présente l'application avec des captures du catalogue, des suggestions de films et du tableau de bord d'administration. Le moteur peut proposer jusqu'à dix films proches de celui qui est consulté.
+
+Les suggestions sont basées sur les caractéristiques des films, pas sur les habitudes ou les préférences personnelles du visiteur. Le dépôt ne fournit pas de mesure de la qualité des suggestions, de tests auprès du public ni de résultats chiffrés sur la fréquentation du cinéma : leur efficacité commerciale n'est donc pas établie.
+
+### 8. À quoi cela sert
+
+L'application facilite la découverte de films pour les visiteurs. Côté cinéma, les indicateurs aident à examiner le catalogue, les genres, les avis et la rentabilité, afin d'éclairer les choix de programmation.
+
+</details>
+
+<details>
+<summary>Quelques précisions techniques (facultatif)</summary>
+
+- Pour comparer les films, le programme tient compte de leur résumé, de leur genre, de leur réalisateur, d'un acteur, de leur compositeur, de leur pays, de leur société de production et de leur année.
+- Le texte du résumé est transformé en une liste des 1 000 mots les plus utiles. Les autres informations sont converties dans un format que le programme peut comparer.
+- Une mesure de ressemblance classe les résultats et affiche les dix films les plus proches du film choisi.
+- Technologies : Python, Pandas, NumPy, Scikit-Learn, SciPy, Streamlit, Plotly, Requests, API TMDB et Deep-translator.
+
+</details>
+
+[Code de l'application Streamlit](https://github.com/aducelli-max/projet_cinema/blob/main/final_app.py) · [README et captures du projet](https://github.com/aducelli-max/projet_cinema)
+
+*Aucune démonstration hébergée en ligne n'est indiquée dans le dépôt ; le lien donne accès au code de l'application.*
 
 ## Compétences
 
