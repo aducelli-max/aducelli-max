@@ -16,7 +16,7 @@
 
 Diplômé en analyse de données, je relie **analyse métier, pilotage de la performance et technologie** pour transformer des données complexes en décisions opérationnelles.
 
-Avec près de 20 ans d'expérience dans des environnements orientés client et performance, j'apporte une lecture concrète des enjeux métier : besoin utilisateur, qualité des données, définition des KPI, optimisation des processus et conduite du changement.
+Avec près de 20 ans d'expérience dans des environnements orientés client et performance dont 8 ans en management d'équipe de 12 collaborateurs, j'apporte une lecture concrète des enjeux métier : besoin utilisateur, qualité des données, définition des KPI, optimisation des processus et conduite du changement.
 
 | Analyse & données | Pilotage & métier | Communication & collaboration |
 |---|---|---|
