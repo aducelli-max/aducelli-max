@@ -170,20 +170,72 @@ L'outil transforme un historique de sorties et des informations météo en repè
   <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-hr.png" alt="Tableau de bord Power BI — ressources humaines" width="49%" /></a>
 </p>
 
+**Outils utilisés :**
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-666666?style=flat-square)
 ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logo=microsoft&logoColor=white)
 
-**Apport du projet**  
-Centraliser quatre domaines métier — ventes, finances, logistique et ressources humaines — dans un tableau de bord décisionnel interactif.
+**En bref :** un tableau de bord pour aider la direction à suivre, au même endroit, les ventes, les finances, les stocks et les équipes.
 
-**Données & API**  
-Base relationnelle de ventes, commandes, clients, produits, employés et stock.  
-Aucune API externe utilisée.
+**À noter :** le projet analyse l'activité à partir des données ; il n'utilise pas de modèle de Machine Learning ni d'API externe.
 
-**ML & méthodes**  
-SQL, Power BI, Power Query, DAX, modélisation relationnelle, contrôle qualité et définition de KPI.
+<details>
+<summary>Étude de cas — les 8 étapes, expliquées simplement</summary>
+
+### 1. Le contexte
+
+Une entreprise qui vend des maquettes et des modèles souhaite mieux suivre son activité. Ses responsables ont besoin d'une vue d'ensemble pour comprendre ce qui se passe dans les ventes, les finances, la logistique et les équipes.
+
+### 2. L'objectif
+
+Créer un tableau de bord Power BI qui rassemble les principaux indicateurs de ces quatre domaines et aide la direction à suivre l'activité. Le besoin exprimé est de pouvoir actualiser le rapport chaque matin.
+
+### 3. Les données
+
+Le projet s'appuie sur une base de données relationnelle contenant des informations sur les clients, les commandes, les produits et les employés. Les analyses couvrent aussi le chiffre d'affaires, les paiements, les stocks et les délais de traitement, selon les informations présentes dans la base.
+
+### 4. La méthode
+
+Avant de construire les graphiques, le projet examine les tables, leurs liens et la qualité des informations. Les indicateurs sont ensuite définis selon les besoins du responsable et répartis par priorité : **indispensables**, **complémentaires** ou **facultatifs**.
+
+### 5. Les outils et le parcours des données
+
+**Parcours :** la base SQL fournit les données ; Power Query aide à les préparer ; Power BI les organise en pages de suivi ; des calculs intégrés mettent à jour les indicateurs selon les filtres choisis.
+
+### 6. Ce qui a été réalisé
+
+Le rapport propose des vues pour quatre sujets :
+
+- **Ventes :** chiffre d'affaires, produits vendus, marges et évolution de l'activité.
+- **Finances :** paiements reçus, montants restant à payer et clients à surveiller.
+- **Logistique :** niveaux de stock, commandes à traiter et délais d'expédition.
+- **Ressources humaines :** suivi des équipes et activité des représentants commerciaux.
+
+Les captures montrent notamment les pages de suivi des ventes, des finances et des ressources humaines. Le dépôt contient également [un enregistrement de la page logistique](https://github.com/aducelli-max/Models-and-Toys-Shop/blob/main/Captures%20d%E2%80%99%C3%A9cran/Enregistrement%20Pilotage%20Logistique.mp4).
+
+### 7. Résultats et limites
+
+Le résultat présenté est un rapport avec des indicateurs et des graphiques filtrables pour aider à repérer les tendances, les retards de paiement ou les stocks à surveiller. Le dépôt ne mesure pas un gain réel de chiffre d'affaires ou de productivité après l'utilisation du tableau de bord.
+
+Certains indicateurs demandés ne peuvent pas toujours être calculés à partir des informations disponibles. Le projet prévoit alors de proposer un indicateur complémentaire plutôt que de présenter un résultat qui ne serait pas étayé. Le besoin d'actualisation chaque matin est décrit dans le dépôt, mais aucune planification automatique de cette actualisation n'y est documentée.
+
+### 8. À quoi cela sert
+
+Le tableau de bord aide les responsables à répondre à des questions concrètes : quelles ventes évoluent, quels clients ont des paiements en retard, quels produits risquent de manquer et quels délais méritent une attention particulière ? Il transforme les données de l'entreprise en repères pour décider où agir.
+
+</details>
+
+<details>
+<summary>Quelques précisions techniques (facultatif)</summary>
+
+- **SQL** sert à consulter les données de la base.
+- **Power Query** prépare les données avant leur affichage.
+- **DAX** permet de définir des calculs, par exemple le chiffre d'affaires par représentant, la marge moyenne ou le délai moyen de traitement des commandes.
+- Les mesures sont conçues pour se recalculer selon les filtres appliqués au rapport. Le projet relève de la Business Intelligence : il décrit l'activité à partir des données, sans modèle prédictif.
+
+</details>
 
 [Fichier du rapport Power BI (.pbit)](https://github.com/aducelli-max/Models-and-Toys-Shop/blob/main/Tableau%20de%20bord%20Toys%20and%20Models.pbit) · [Dépôt et captures](https://github.com/aducelli-max/Models-and-Toys-Shop)
 
