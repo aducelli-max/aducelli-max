@@ -14,41 +14,52 @@
 
 ## À propos
 
-Diplômé en analyse de données, je relie **analyse métier, pilotage de la performance et technologie** pour transformer des données complexes en décisions opérationnelles.
+Diplômé en analyse de données et fort de près de 20 ans d'expérience métier, je commence par **comprendre le fonctionnement de l'entreprise, ses irritants et ses objectifs**. Les outils viennent ensuite : ils servent à fiabiliser le diagnostic, mesurer la performance et éclairer les décisions.
 
-Avec près de 20 ans d'expérience dans des environnements orientés client et performance, j'apporte une lecture concrète des enjeux métier : besoin utilisateur, qualité des données, définition des KPI, optimisation des processus et conduite du changement.
+Mon expérience en relation client, administration des ventes et recouvrement me permet de relier les données à la réalité opérationnelle : équipes, processus, indicateurs, risques et qualité de service.
 
-| Analyse & données | Pilotage & métier | Communication & collaboration |
-|---|---|---|
-| SQL · Python · Pandas · NumPy | KPI · CRM Salesforce · Excel | Data storytelling |
-| Power BI · DAX · Power Query | Reporting · Analyse de performance | Travail transverse |
-| Machine Learning · NLP | Recouvrement · Relation client | Conduite du changement |
+## Expertise métier
+
+| Domaine | Expérience concrète |
+|---|---|
+| **Management d'équipe** | Pilotage d'une équipe de 12 collaborateurs en relation client et administration des ventes. |
+| **Performance opérationnelle** | Suivi d'une activité allant jusqu'à 150 dossiers par jour, avec un SLA de 48 heures. |
+| **Indicateurs de gestion** | Définition et suivi de KPI de qualité, productivité, performance et rentabilité ; analyse des écarts et plans d'action. |
+| **Optimisation des processus** | Cartographie et fiabilisation des processus pour réduire les anomalies et améliorer l'efficacité des traitements. |
+| **Relation client** | Expérience en réclamations, fidélisation, reconquête et gestion de comptes grands comptes. |
+| **Risques & recouvrement** | Analyse des retards de paiement, litiges et données de recouvrement ; suivi de partenaires et de leur performance. |
+| **Accompagnement au changement** | Coordination avec les équipes IT, Commerce et Marketing ; accompagnement des évolutions d'outils. |
+
+**Ma démarche Data Analyst :** comprendre le problème métier, vérifier les données disponibles, analyser les indicateurs, puis choisir les outils adaptés pour proposer une réponse utile.
 
 ## Ma polyvalence
 
 ```mermaid
 flowchart LR
-    A[1. Besoin métier] --> B[2. Données fiables]
-    B --> C[3. Analyse & KPI]
-    C --> D[4. Modélisation & BI]
-    D --> E[5. Décision actionnable]
+    A[1. Comprendre le besoin] --> B[2. Comprendre le processus]
+    B --> C[3. Vérifier les données]
+    C --> D[4. Analyser les KPI]
+    D --> E[5. Choisir les outils adaptés]
+    E --> F[6. Éclairer la décision]
 
-    A -.- F[Près de 20 ans de relation client<br/>recouvrement & management]
-    B -.- G[CRM Salesforce, Excel, SQL<br/>ventes, clients, opérations]
-    C -.- H[Python, DAX, statistiques<br/>écarts, tendances, risques]
-    D -.- I[Power BI, Machine Learning<br/>tableaux de bord & prévisions]
-    E -.- J[Prioriser, optimiser<br/>piloter & accompagner le changement]
+    A -.- G[Écoute des besoins métier<br/>et des équipes]
+    B -.- H[Relation client, ADV<br/>et recouvrement]
+    C -.- I[Contrôle et fiabilisation<br/>des données]
+    D -.- J[Performance, qualité,<br/>productivité et risques]
+    E -.- K[Excel, SQL, Python<br/>et Power BI]
+    F -.- L[Recommandations,<br/>plans d'action et changement]
 ```
 
-**À lire simplement :** je transforme une question métier en données vérifiées, puis en indicateurs, visualisations ou modèles qui permettent de décider plus vite.
+**À lire simplement :** je pars de la réalité métier et des problèmes à résoudre. L'analyse et les outils informatiques interviennent ensuite, au service d'une décision concrète.
 
-| Légende | Signification |
+| Étape | Ce qu'elle signifie |
 |---|---|
-| **Besoin métier** | Comprendre ce que le décideur veut améliorer |
-| **Données fiables** | Collecter, nettoyer et contrôler les informations |
-| **Analyse & KPI** | Mesurer la performance, les écarts et les tendances |
-| **Modélisation & BI** | Prédire, segmenter ou construire des tableaux de bord |
-| **Décision actionnable** | Transformer les résultats en actions concrètes |
+| **Comprendre le besoin** | Clarifier le problème de l'entreprise et l'objectif métier |
+| **Comprendre le processus** | Identifier les acteurs, les étapes et les irritants opérationnels |
+| **Vérifier les données** | Contrôler leur qualité et leur pertinence pour répondre au besoin |
+| **Analyser les KPI** | Mesurer la performance et repérer écarts et risques |
+| **Choisir les outils adaptés** | Utiliser Excel, SQL, Python ou Power BI selon la question |
+| **Éclairer la décision** | Présenter les constats et pistes d'action aux équipes métier |
 
 ## CV
 
