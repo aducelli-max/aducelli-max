@@ -16,7 +16,7 @@
 
 Diplômé en analyse de données et fort de près de 20 ans d'expérience métier, je commence par **comprendre le fonctionnement de l'entreprise, ses irritants et ses objectifs**. Les outils viennent ensuite : ils servent à fiabiliser le diagnostic, mesurer la performance et éclairer les décisions.
 
-Mon expérience en relation client, administration des ventes et recouvrement me permet de relier les données à la réalité opérationnelle : équipes, processus, indicateurs, risques et qualité de service.
+Mon expérience en relation client, administration des ventes et recouvrement me permet de relier les données à la réalité opérationnelle : équipes, processus, indicateurs, risques et qualité de service. J'ai notamment exercé pendant 8 ans le management d'une équipe de 12 collaborateurs.
 
 ## Expertise métier
 
