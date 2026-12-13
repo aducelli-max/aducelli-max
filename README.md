@@ -77,7 +77,7 @@ flowchart LR
 
 ## Projets publics
 
-### 🏃 [Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava)
+### <a href="https://github.com/aducelli-max/Running-Analytics-Strava"><img src="./assets/strava-project-logo.jpg" alt="Logo du projet Strava" width="42" /></a> [Running-Analytics-Strava](https://github.com/aducelli-max/Running-Analytics-Strava)
 
 **En bref :** j'ai créé une application qui met en regard mes sorties Strava et la météo. Elle compare une course à une estimation et aide à repérer un créneau de course plus favorable.
 
@@ -160,7 +160,7 @@ L'outil transforme un historique de sorties et des informations météo en repè
 
 ---
 
-### 📊 [Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop)
+### <a href="https://github.com/aducelli-max/Models-and-Toys-Shop"><img src="./assets/toys-project-logo.png" alt="Logo de Models and Toys Shop" width="42" /></a> [Models-and-Toys-Shop](https://github.com/aducelli-max/Models-and-Toys-Shop)
 
 **En bref :** un tableau de bord pour aider la direction à suivre, au même endroit, les ventes, les finances, les stocks et les équipes.
 
@@ -241,7 +241,7 @@ Le tableau de bord aide les responsables à répondre à des questions concrète
 
 ---
 
-### 🎬 [projet_cinema](https://github.com/aducelli-max/projet_cinema)
+### <a href="https://github.com/aducelli-max/projet_cinema"><img src="./assets/cinema-project-logo.png" alt="Logo du projet cinéma" width="42" /></a> [projet_cinema](https://github.com/aducelli-max/projet_cinema)
 
 **En bref :** une application qui aide les spectateurs à découvrir des films proches de celui qu'ils choisissent, et donne au cinéma des indicateurs pour suivre son activité.
 
